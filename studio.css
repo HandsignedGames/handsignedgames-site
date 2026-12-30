@@ -10,7 +10,6 @@ section{width:47%;text-shadow:0 2px 9px #000}
 h1{font:550 6.1vw/1 Cinzel,serif;letter-spacing:-.045em;margin:.22em auto .3em;color:#fff1d6}
 h1>span{display:block;font-size:1.12em;color:#f3ce88}
 i{font:italic .62em EB,serif;vertical-align:.14em}
-.comma{position:absolute;font-size:.52em;transform:translateY(80%)}
 p{margin:0}
 .divider,footer{display:flex;align-items:center;justify-content:center}
 .divider{gap:.75rem;margin:2em auto .7em}
