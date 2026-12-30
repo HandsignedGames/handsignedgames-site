@@ -1,0 +1,36 @@
+@font-face{font-family:Cinzel;src:url(Cinzel.ttf);font-weight:400 900;font-display:swap}
+@font-face{font-family:EB;src:url(Garamond.woff2);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#06100e;color:#f5ebd8;font:clamp(20px,1.65vw,30px)/1.35 EB,serif;text-align:center;min-height:100svh;display:flex;flex-direction:column}
+main{position:relative;isolation:isolate;display:flex;align-items:center;flex:1;padding:5vh 0;min-height:580px}
+.hero,main:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% center;z-index:-2}
+main:after{content:"";background:linear-gradient(90deg,#020b099e,#02100c80 37%,transparent 59%),linear-gradient(transparent 80%,#06100e);z-index:-1}
+section{width:47%;text-shadow:0 2px 9px #000}
+.seal{width:38px}
+h1{font:550 6.1vw/1 Cinzel,serif;letter-spacing:-.045em;margin:.22em auto .3em;color:#fff1d6}
+h1>span{display:block;font-size:1.12em;color:#f3ce88}
+i{font:italic .62em EB,serif;vertical-align:.14em}
+.comma{position:absolute;font-size:.52em;transform:translateY(80%)}
+p{margin:0}
+.divider,footer{display:flex;align-items:center;justify-content:center}
+.divider{gap:.75rem;margin:2em auto .7em}
+.divider:before,.divider:after{content:"";width:8vw;height:1px;background:linear-gradient(90deg,transparent,#c59551)}
+.divider:after{transform:rotate(180deg)}
+h2{font:600 clamp(16px,1.52vw,29px) Cinzel,serif;letter-spacing:.16em;margin:0 0 .35em;color:#f0d297}
+.studio{font-size:max(.85em,17px)}
+footer{border-top:1px solid #b88b5059;padding:clamp(20px,3vh,44px) 0}
+a{display:inline-flex;align-items:center;gap:.65em;color:#ecd4a9;font-size:clamp(18px,1.4vw,25px);text-underline-offset:6px;text-decoration-color:transparent}
+a:hover,a:focus-visible{text-decoration-color:currentColor;color:white}
+@media(max-aspect-ratio:6/5),(max-width:760px){
+main{flex-direction:column;justify-content:flex-start;min-height:auto;padding:0 0 1.4rem}
+.hero{position:relative;height:clamp(245px,48svh,110vw);object-position:95% 44%;mask-image:linear-gradient(black 69%,transparent)}
+main:after{display:none}
+section{width:100%;margin:auto 0;padding-top:8px}
+.seal{width:30px}
+h1{font-size:min(13.2vw,89px)}
+.divider:before,.divider:after{width:20vw}
+.divider{margin:1.3em auto .5em}
+body{font-size:clamp(18px,5vw,22px)}
+footer{padding:18px 0}
+}
+
